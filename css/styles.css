@@ -1761,36 +1761,6 @@ body {
     }
 }
 
-
-/* Botón Dorado Principal en Hero */
-.hero-cta-wrapper {
-    margin-bottom: 28px;
-}
-
-.btn-hero-live {
-    background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
-    color: #ffffff;
-    border: 2px solid rgba(255, 255, 255, 0.25);
-    padding: 15px 34px;
-    border-radius: 50px;
-    font-family: 'Oswald', sans-serif;
-    font-size: 1.15rem;
-    font-weight: 600;
-    letter-spacing: 2px;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    box-shadow: 0 8px 25px rgba(243, 156, 18, 0.45);
-    transition: all 0.3s ease;
-}
-
-.btn-hero-live:hover {
-    transform: translateY(-3px) scale(1.03);
-    box-shadow: 0 12px 30px rgba(243, 156, 18, 0.65);
-    background: linear-gradient(135deg, #f5a623 0%, #d35400 100%);
-}
-
 /* Cuadrícula Simétrica de Tarjetas del Blog */
 .blog-grid {
     display: grid;
@@ -1856,4 +1826,85 @@ body {
     .blog-card img {
         height: 210px;
     }
+}
+
+/* ==========================================================================
+   AJUSTES FINALES: GRIS ELEGANTE + BOTONES DORADOS REDES SOCIALES
+   ========================================================================== */
+
+/* 1. Botones grandes y dorados de Facebook y YouTube */
+.social-links-hero {
+    display: flex;
+    gap: 28px;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.social-links-hero a {
+    width: 66px !important;
+    height: 66px !important;
+    background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%) !important;
+    border: 2px solid rgba(255, 255, 255, 0.35) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 25px rgba(243, 156, 18, 0.55) !important;
+    transition: all 0.3s ease !important;
+}
+
+.social-links-hero a:hover {
+    transform: translateY(-4px) scale(1.12) !important;
+    background: linear-gradient(135deg, #f5b041 0%, #d35400 100%) !important;
+    box-shadow: 0 12px 30px rgba(243, 156, 18, 0.8) !important;
+}
+
+.social-links-hero svg {
+    width: 32px !important;
+    height: 32px !important;
+    fill: #ffffff !important;
+}
+
+/* 2. Quitar tono azul y restaurar filtro gris/negro elegante en portada */
+.hero-overlay {
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.55) 0%,
+        rgba(20, 20, 20, 0.65) 50%,
+        rgba(15, 15, 15, 0.85) 100%
+    ) !important;
+}
+
+.hero-slide img {
+    filter: grayscale(100%) contrast(1.08) !important;
+}
+
+/* 3. Barra superior, botones y pie de página en gris antracita elegante */
+.header.scrolled {
+    background: rgba(24, 24, 27, 0.95) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.radio-player {
+    background: rgba(24, 24, 27, 0.82) !important;
+}
+
+.btn-read,
+.carousel-btn,
+.btn-submit,
+.scroll-to-top {
+    background: #27272a !important;
+}
+
+.btn-read:hover,
+.carousel-btn:hover,
+.btn-submit:hover,
+.scroll-to-top:hover {
+    background: #f39c12 !important;
+    color: #ffffff !important;
+}
+
+.footer {
+    background: linear-gradient(135deg, #18181b 0%, #27272a 100%) !important;
 }
