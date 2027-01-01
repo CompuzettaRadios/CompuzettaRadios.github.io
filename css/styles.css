@@ -596,40 +596,40 @@ body {
     transform: translateY(-3px);
 }
 
+/* Botones de Redes Sociales Llamativos en Hero */
 .social-links-hero {
     display: flex;
-    gap: 18px;
+    gap: 28px;
     justify-content: center;
-    animation: fadeInUp 0.9s ease-out 1s forwards;
-    opacity: 0;
+    margin-top: 25px;
 }
 
 .social-links-hero a {
-    width: 48px;
-    height: 48px;
-    background: rgba(255, 255, 255, 0.12);
-    border: 1px solid rgba(245, 158, 11, 0.45);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.3s ease;
-    color: var(--white);
+    width: 66px !important;
+    height: 66px !important;
+    background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%) !important;
+    border: 2px solid rgba(255, 255, 255, 0.35) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 25px rgba(243, 156, 18, 0.55) !important;
+    transition: all 0.3s ease !important;
 }
 
 .social-links-hero a:hover {
-    transform: translateY(-4px) scale(1.1);
-    background: var(--secondary);
-    border-color: var(--secondary);
-    color: var(--primary-dark);
-    box-shadow: 0 6px 20px var(--secondary-glow);
+    transform: translateY(-4px) scale(1.12) !important;
+    background: linear-gradient(135deg, #f5b041 0%, #d35400 100%) !important;
+    box-shadow: 0 12px 30px rgba(243, 156, 18, 0.8) !important;
 }
 
 .social-links-hero svg {
-    width: 22px;
-    height: 22px;
-    fill: currentColor;
+    width: 32px !important;
+    height: 32px !important;
+    fill: #ffffff !important;
 }
+
 
 /* ==========================================================================
    QUIÉNES SOMOS
