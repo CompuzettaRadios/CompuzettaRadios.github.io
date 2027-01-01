@@ -1908,3 +1908,8 @@ body {
 .footer {
     background: linear-gradient(135deg, #18181b 0%, #27272a 100%) !important;
 }
+/* Foto de Quiénes Somos en escala de grises elegante */
+.quienes-image img {
+    filter: grayscale(100%) contrast(1.08) !important;
+    transition: filter 0.4s ease, transform 0.4s ease !important;
+}
