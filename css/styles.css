@@ -1285,12 +1285,11 @@ body {
     }
 }
 
-/* POPUP AÑO NUEVO 2026 */
+/* POPUP BENDICIÓN 2027 */
 .popup-overlay {
-    display: none; /* ← CAMBIAR A "flex" PARA ACTIVAR / "none" PARA DESACTIVAR */
+    display: none; /* JS o clase .active lo muestra con flex */
     position: fixed;
-    top: 0;
-    left: 0;
+    inset: 0;
     width: 100%;
     height: 100%;
     background: rgba(0, 0, 0, 0.85);
@@ -1302,35 +1301,30 @@ body {
 }
 
 .popup-overlay.active {
-    animation: popupFadeIn 0.5s ease;
+    display: flex;
+    animation: popupFadeIn 0.4s ease;
 }
 
 @keyframes popupFadeIn {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
 
 .popup-container {
     position: relative;
-    max-width: 600px;
-    width: 100%;
-    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
-    border-radius: 20px;
+    width: min(92vw, 760px);
+    max-height: 90vh;
+    background: #0b192c;
+    border-radius: 18px;
     overflow: hidden;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
-    animation: popupSlideIn 0.6s ease;
-    border: 3px solid #f39c12;
-    max-height: 90vh; /* ← NUEVO: Limita altura total */
-    overflow-y: auto; /* ← NUEVO: Scroll si es muy largo */
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+    border: 3px solid var(--secondary);
+    animation: popupSlideIn 0.45s ease;
 }
 
 @keyframes popupSlideIn {
     from {
-        transform: scale(0.8) translateY(-50px);
+        transform: scale(0.92) translateY(-20px);
         opacity: 0;
     }
     to {
@@ -1341,124 +1335,57 @@ body {
 
 .popup-close {
     position: absolute;
-    top: 10px; /* ← AJUSTADO: Más cerca del borde */
-    right: 10px; /* ← AJUSTADO: Más cerca del borde */
+    top: 12px;
+    right: 12px;
     width: 40px;
     height: 40px;
-    background: rgba(0, 0, 0, 0.8); /* ← MEJORADO: Fondo más oscuro */
-    border: 2px solid white;
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #ffffff;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    z-index: 100000; /* ← MEJORADO: Z-index muy alto */
-    transition: all 0.3s;
-    color: white;
+    z-index: 100000;
+    transition: all 0.25s ease;
+    color: #ffffff;
     font-size: 24px;
     font-weight: bold;
+    line-height: 1;
 }
 
 .popup-close:hover {
-    background: #f39c12;
-    transform: rotate(90deg) scale(1.1); /* ← MEJORADO: Efecto hover */
-    border-color: #f39c12;
+    background: var(--secondary);
+    border-color: var(--secondary);
+    transform: rotate(90deg) scale(1.08);
 }
 
+/* Imagen completa sin aplastar ni recortar el texto */
 .popup-image {
+    display: block;
     width: 100%;
-    max-height: 250px; /* ← CORREGIDO: Altura máxima fija */
-    object-fit: cover; /* ← CORREGIDO: Recorta bien la imagen */
-    display: block;
+    height: auto;
+    max-height: 82vh;
+    object-fit: contain;
+    background: #0b192c;
 }
 
-.popup-content {
-    padding: 30px;
-    text-align: center;
-    color: white;
-}
-
-.popup-title {
-    font-size: 2rem;
-    font-weight: 700;
-    color: #f39c12;
-    margin-bottom: 15px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-}
-
-.popup-text {
-    font-size: 1.1rem;
-    line-height: 1.8;
-    margin-bottom: 15px;
-    color: #ecf0f1;
-}
-
-.popup-verse {
-    font-style: italic;
-    color: #f39c12;
-    font-size: 1rem;
-    margin: 20px 0;
-    padding: 15px;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 10px;
-    border-left: 4px solid #f39c12;
-}
-
-.popup-signature {
-    margin-top: 25px;
-    font-size: 1rem;
-    color: #95a5a6;
-    font-weight: 500;
-}
-
-.popup-signature strong {
-    color: #f39c12;
-    display: block;
-    font-size: 1.2rem;
-    margin-top: 5px;
-}
-
-@keyframes popupFadeOut {
-    from {
-        opacity: 1;
-    }
-    to {
-        opacity: 0;
-    }
-}
-
-/* Responsive */
 @media (max-width: 768px) {
+    .popup-overlay {
+        padding: 12px;
+    }
+
     .popup-container {
-        max-width: 95%;
-        border-radius: 15px;
+        width: 96vw;
+        border-radius: 14px;
     }
 
     .popup-image {
-        max-height: 180px; /* ← AJUSTADO: Más pequeño en móvil */
+        max-height: 78vh;
     }
 
-    .popup-content {
-        padding: 20px;
-    }
-
-    .popup-title {
-        font-size: 1.5rem;
-    }
-
-    .popup-text {
-        font-size: 1rem;
-    }
-
-    .popup-verse {
-        font-size: 0.9rem;
-        padding: 12px;
-    }
-    
     .popup-close {
-        top: 8px; /* ← AJUSTADO: Mejor posición en móvil */
+        top: 8px;
         right: 8px;
         width: 36px;
         height: 36px;
