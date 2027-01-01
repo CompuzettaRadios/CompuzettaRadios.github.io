@@ -58,6 +58,13 @@
                             <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z"/>
                         </svg>
                     </button>
+                    <div class="live-status" id="liveStatus">
+                        <span class="live-dot"></span>
+                        <span class="live-text">EN VIVO</span>
+                        <div class="equalizer" id="equalizer">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
                     <div class="volume-control">
                         <svg viewBox="0 0 24 24" fill="currentColor" class="volume-icon">
                             <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/>
@@ -65,6 +72,7 @@
                         <input type="range" id="volumeSlider" min="0" max="100" value="70" class="volume-slider">
                     </div>
                 </div>
+
 
                 <!-- Menu Toggle -->
                 <div class="menu-toggle" id="menuToggle">
@@ -109,6 +117,10 @@
                 <span class="hero-line">RADIO</span>
             </h1>
             <div class="social-links-hero">
+            
+            <!-- 2. En .social-links-hero (antes de Facebook): -->
+            <button id="heroPlayBtn" class="btn-hero-live">▶ ESCUCHAR RADIO EN VIVO</button>
+
                 <a href="https://www.facebook.com/profile.php?id=100067028263478" target="_blank" aria-label="Facebook">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                         <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
@@ -157,6 +169,13 @@
             <p class="title-front">ÚLTIMOS POST</p>
         </div>
         <div class="blog-grid">
+
+<!-- 3. En .blog-grid (al inicio, antes de blog3): -->
+<article class="blog-card featured-post">
+  <img src="images/bendecido-2027.jpg" alt="Bendecido 2027 Jeremías 33:3">
+  <div class="blog-content"><span class="badge-new">MENSAJE 2027</span><h3>2027: Clama a Mí y Yo Te Responderé</h3><p class="date">diciembre 31, 2026</p><p>"Clama a mí, y yo te responderé, y te enseñaré cosas grandes y ocultas..." (Jeremías 33:3)</p><button class="btn-read" data-blog="blog2027">Leer más</button></div>
+</article>
+
     <!-- Blog 3 - Acepta tu Llamado 2026 (MÁS RECIENTE) -->
     <article class="blog-card">
         <img src="images/pedro.png" alt="Acepta tu Llamado 2026">
